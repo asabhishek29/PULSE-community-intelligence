@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1786210001996,
+    "title": "Broken street light",
+    "description": "The street light near the main road has not been working for several days.",
+    "category": "Infrastructure",
+    "location": "Salt Lake, Kolkata",
+    "createdAt": "2026-08-08T17:26:41.996Z",
+    "status": "Reported"
+  },
+  {
+    "id": 1786211534243,
+    "title": "Water leakage",
+    "description": "Water is leaking from a public pipe.",
+    "category": "Water",
+    "location": "Salt Lake, Kolkata",
+    "status": "Verified",
+    "createdAt": "2026-08-08T17:52:14.243Z"
+  }
+]
